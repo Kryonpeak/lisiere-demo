@@ -1,2 +1,3 @@
-# lisiere-demo
-LISIÈRE — multilingual wholesale textile catalogue demo.
+# LISIÈRE — public demonstration
+
+Compiled website demonstration for the KryonPeak portfolio. No production services or live transactions.
